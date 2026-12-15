@@ -102,6 +102,7 @@ This repo contains solutions to all the problems I have solved on leecode .
 | [0018-4sum](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0018-4sum/) | Medium |
 | [0027-remove-element](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0027-remove-element/) | Easy |
 | [0035-search-insert-position](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0035-search-insert-position/) | Easy |
+| [0046-permutations](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0046-permutations/) | Medium |
 | [0053-maximum-subarray](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0053-maximum-subarray/) | Medium |
 | [0066-plus-one](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0066-plus-one/) | Easy |
 | [0136-single-number](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0136-single-number/) | Easy |
@@ -447,6 +448,7 @@ This repo contains solutions to all the problems I have solved on leecode .
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0022-generate-parentheses](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0022-generate-parentheses/) | Medium |
+| [0046-permutations](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0046-permutations/) | Medium |
 | [0301-remove-invalid-parentheses](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0301-remove-invalid-parentheses/) | Hard |
 | [1096-brace-expansion-ii](https://github.com/sahishnuvpatil-art/leetcode/tree/main/1096-brace-expansion-ii/) | Hard |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/sahishnuvpatil-art/leetcode/tree/main/3348-smallest-divisible-digit-product-ii/) | Hard |
