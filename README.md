@@ -17,6 +17,7 @@ This repo contains solutions to all the problems I have solved on leecode .
 | [0231-power-of-two](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0231-power-of-two/) | Easy |
 | [0258-add-digits](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0258-add-digits/) | Easy |
 | [0268-missing-number](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0268-missing-number/) | Easy |
+| [0326-power-of-three](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0326-power-of-three/) | Easy |
 | [0412-fizz-buzz](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0412-fizz-buzz/) | Easy |
 | [0486-predict-the-winner](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0486-predict-the-winner/) | Medium |
 | [0509-fibonacci-number](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0509-fibonacci-number/) | Easy |
@@ -344,6 +345,7 @@ This repo contains solutions to all the problems I have solved on leecode .
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0231-power-of-two](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0231-power-of-two/) | Easy |
+| [0326-power-of-three](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0326-power-of-three/) | Easy |
 | [0486-predict-the-winner](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0486-predict-the-winner/) | Medium |
 | [0509-fibonacci-number](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0509-fibonacci-number/) | Easy |
 | [3483-unique-3-digit-even-numbers](https://github.com/sahishnuvpatil-art/leetcode/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
