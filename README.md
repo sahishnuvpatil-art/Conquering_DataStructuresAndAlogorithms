@@ -18,6 +18,7 @@ This repo contains solutions to all the problems I have solved on leecode .
 | [0258-add-digits](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0258-add-digits/) | Easy |
 | [0268-missing-number](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0268-missing-number/) | Easy |
 | [0326-power-of-three](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0326-power-of-three/) | Easy |
+| [0342-power-of-four](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0342-power-of-four/) | Easy |
 | [0412-fizz-buzz](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0412-fizz-buzz/) | Easy |
 | [0486-predict-the-winner](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0486-predict-the-winner/) | Medium |
 | [0509-fibonacci-number](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0509-fibonacci-number/) | Easy |
@@ -346,6 +347,7 @@ This repo contains solutions to all the problems I have solved on leecode .
 | ------- | ------- |
 | [0231-power-of-two](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0231-power-of-two/) | Easy |
 | [0326-power-of-three](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0326-power-of-three/) | Easy |
+| [0342-power-of-four](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0342-power-of-four/) | Easy |
 | [0486-predict-the-winner](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0486-predict-the-winner/) | Medium |
 | [0509-fibonacci-number](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0509-fibonacci-number/) | Easy |
 | [3483-unique-3-digit-even-numbers](https://github.com/sahishnuvpatil-art/leetcode/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
@@ -408,6 +410,7 @@ This repo contains solutions to all the problems I have solved on leecode .
 | [0136-single-number](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0136-single-number/) | Easy |
 | [0231-power-of-two](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0231-power-of-two/) | Easy |
 | [0268-missing-number](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0268-missing-number/) | Easy |
+| [0342-power-of-four](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0342-power-of-four/) | Easy |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/sahishnuvpatil-art/leetcode/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
 | [1386-cinema-seat-allocation](https://github.com/sahishnuvpatil-art/leetcode/tree/main/1386-cinema-seat-allocation/) | Medium |
 | [1486-xor-operation-in-an-array](https://github.com/sahishnuvpatil-art/leetcode/tree/main/1486-xor-operation-in-an-array/) | Easy |
