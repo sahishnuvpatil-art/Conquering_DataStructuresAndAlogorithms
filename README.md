@@ -19,6 +19,7 @@ This repo contains solutions to all the problems I have solved on leecode .
 | [0268-missing-number](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0268-missing-number/) | Easy |
 | [0326-power-of-three](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0326-power-of-three/) | Easy |
 | [0342-power-of-four](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0342-power-of-four/) | Easy |
+| [0371-sum-of-two-integers](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0371-sum-of-two-integers/) | Medium |
 | [0412-fizz-buzz](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0412-fizz-buzz/) | Easy |
 | [0486-predict-the-winner](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0486-predict-the-winner/) | Medium |
 | [0509-fibonacci-number](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0509-fibonacci-number/) | Easy |
@@ -414,6 +415,7 @@ This repo contains solutions to all the problems I have solved on leecode .
 | [0231-power-of-two](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0231-power-of-two/) | Easy |
 | [0268-missing-number](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0268-missing-number/) | Easy |
 | [0342-power-of-four](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0342-power-of-four/) | Easy |
+| [0371-sum-of-two-integers](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0371-sum-of-two-integers/) | Medium |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/sahishnuvpatil-art/leetcode/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
 | [1386-cinema-seat-allocation](https://github.com/sahishnuvpatil-art/leetcode/tree/main/1386-cinema-seat-allocation/) | Medium |
 | [1486-xor-operation-in-an-array](https://github.com/sahishnuvpatil-art/leetcode/tree/main/1486-xor-operation-in-an-array/) | Easy |
