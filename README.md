@@ -10,6 +10,7 @@ This repo contains solutions to all the problems I have solved on leecode .
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0009-palindrome-number](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0009-palindrome-number/) | Easy |
+| [0060-permutation-sequence](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0060-permutation-sequence/) | Hard |
 | [0066-plus-one](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0066-plus-one/) | Easy |
 | [0070-climbing-stairs](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0070-climbing-stairs/) | Easy |
 | [0168-excel-sheet-column-title](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0168-excel-sheet-column-title/) | Easy |
@@ -349,6 +350,7 @@ This repo contains solutions to all the problems I have solved on leecode .
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0060-permutation-sequence](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0060-permutation-sequence/) | Hard |
 | [0231-power-of-two](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0231-power-of-two/) | Easy |
 | [0326-power-of-three](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0326-power-of-three/) | Easy |
 | [0342-power-of-four](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0342-power-of-four/) | Easy |
