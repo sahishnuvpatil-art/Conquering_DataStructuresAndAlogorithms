@@ -159,6 +159,7 @@ This repo contains solutions to all the problems I have solved on leecode .
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/sahishnuvpatil-art/leetcode/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [2333-minimum-sum-of-squared-difference](https://github.com/sahishnuvpatil-art/leetcode/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/sahishnuvpatil-art/leetcode/tree/main/2535-difference-between-element-sum-and-digit-sum-of-an-array/) | Easy |
+| [2596-check-knight-tour-configuration](https://github.com/sahishnuvpatil-art/leetcode/tree/main/2596-check-knight-tour-configuration/) | Medium |
 | [2778-sum-of-squares-of-special-elements](https://github.com/sahishnuvpatil-art/leetcode/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
 | [2798-number-of-employees-who-met-the-target](https://github.com/sahishnuvpatil-art/leetcode/tree/main/2798-number-of-employees-who-met-the-target/) | Easy |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/sahishnuvpatil-art/leetcode/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
@@ -245,6 +246,7 @@ This repo contains solutions to all the problems I have solved on leecode .
 | [0412-fizz-buzz](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0412-fizz-buzz/) | Easy |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/sahishnuvpatil-art/leetcode/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
 | [2180-count-integers-with-even-digit-sum](https://github.com/sahishnuvpatil-art/leetcode/tree/main/2180-count-integers-with-even-digit-sum/) | Easy |
+| [2596-check-knight-tour-configuration](https://github.com/sahishnuvpatil-art/leetcode/tree/main/2596-check-knight-tour-configuration/) | Medium |
 | [2974-minimum-number-game](https://github.com/sahishnuvpatil-art/leetcode/tree/main/2974-minimum-number-game/) | Easy |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/sahishnuvpatil-art/leetcode/tree/main/3069-distribute-elements-into-two-arrays-i/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/sahishnuvpatil-art/leetcode/tree/main/3498-reverse-degree-of-a-string/) | Easy |
@@ -466,6 +468,7 @@ This repo contains solutions to all the problems I have solved on leecode .
 | [0733-flood-fill](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0733-flood-fill/) | Easy |
 | [1254-number-of-closed-islands](https://github.com/sahishnuvpatil-art/leetcode/tree/main/1254-number-of-closed-islands/) | Medium |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/sahishnuvpatil-art/leetcode/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
+| [2596-check-knight-tour-configuration](https://github.com/sahishnuvpatil-art/leetcode/tree/main/2596-check-knight-tour-configuration/) | Medium |
 | [3310-remove-methods-from-project](https://github.com/sahishnuvpatil-art/leetcode/tree/main/3310-remove-methods-from-project/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
@@ -474,6 +477,7 @@ This repo contains solutions to all the problems I have solved on leecode .
 | [0733-flood-fill](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0733-flood-fill/) | Easy |
 | [1096-brace-expansion-ii](https://github.com/sahishnuvpatil-art/leetcode/tree/main/1096-brace-expansion-ii/) | Hard |
 | [1254-number-of-closed-islands](https://github.com/sahishnuvpatil-art/leetcode/tree/main/1254-number-of-closed-islands/) | Medium |
+| [2596-check-knight-tour-configuration](https://github.com/sahishnuvpatil-art/leetcode/tree/main/2596-check-knight-tour-configuration/) | Medium |
 | [3310-remove-methods-from-project](https://github.com/sahishnuvpatil-art/leetcode/tree/main/3310-remove-methods-from-project/) | Medium |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/sahishnuvpatil-art/leetcode/tree/main/3568-minimum-moves-to-clean-the-classroom/) | Medium |
 ## Backtracking
@@ -573,6 +577,7 @@ This repo contains solutions to all the problems I have solved on leecode .
 | [1254-number-of-closed-islands](https://github.com/sahishnuvpatil-art/leetcode/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1672-richest-customer-wealth](https://github.com/sahishnuvpatil-art/leetcode/tree/main/1672-richest-customer-wealth/) | Easy |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/sahishnuvpatil-art/leetcode/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
+| [2596-check-knight-tour-configuration](https://github.com/sahishnuvpatil-art/leetcode/tree/main/2596-check-knight-tour-configuration/) | Medium |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/sahishnuvpatil-art/leetcode/tree/main/3568-minimum-moves-to-clean-the-classroom/) | Medium |
 ## Polygons
 | Problem Name | Difficulty |
