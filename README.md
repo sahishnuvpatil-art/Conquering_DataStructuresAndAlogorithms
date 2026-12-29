@@ -111,6 +111,7 @@ This repo contains solutions to all the problems I have solved on leecode .
 | [0018-4sum](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0018-4sum/) | Medium |
 | [0027-remove-element](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0027-remove-element/) | Easy |
 | [0035-search-insert-position](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0035-search-insert-position/) | Easy |
+| [0036-valid-sudoku](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0036-valid-sudoku/) | Medium |
 | [0039-combination-sum](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0039-combination-sum/) | Medium |
 | [0040-combination-sum-ii](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0040-combination-sum-ii/) | Medium |
 | [0046-permutations](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0046-permutations/) | Medium |
@@ -276,6 +277,7 @@ This repo contains solutions to all the problems I have solved on leecode .
 | ------- | ------- |
 | [0001-two-sum](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0001-two-sum/) | Easy |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
+| [0036-valid-sudoku](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0036-valid-sudoku/) | Medium |
 | [0169-majority-element](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0169-majority-element/) | Easy |
 | [0202-happy-number](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0202-happy-number/) | Easy |
 | [0268-missing-number](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0268-missing-number/) | Easy |
@@ -577,6 +579,7 @@ This repo contains solutions to all the problems I have solved on leecode .
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0036-valid-sudoku](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0036-valid-sudoku/) | Medium |
 | [0733-flood-fill](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0733-flood-fill/) | Easy |
 | [0835-image-overlap](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0835-image-overlap/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/sahishnuvpatil-art/leetcode/tree/main/1254-number-of-closed-islands/) | Medium |
