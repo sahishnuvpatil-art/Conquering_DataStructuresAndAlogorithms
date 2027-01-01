@@ -697,6 +697,7 @@ This repo contains solutions to all the problems I have solved on leecode .
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0237-delete-node-in-a-linked-list](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0237-delete-node-in-a-linked-list/) | Medium |
 | [0707-design-linked-list](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0707-design-linked-list/) | Medium |
 ## Design
 | Problem Name | Difficulty |
