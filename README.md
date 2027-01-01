@@ -386,6 +386,7 @@ This repo contains solutions to all the problems I have solved on leecode .
 | ------- | ------- |
 | [0015-3sum](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0015-3sum/) | Medium |
 | [0018-4sum](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0018-4sum/) | Medium |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
 | [0027-remove-element](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0027-remove-element/) | Easy |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0125-valid-palindrome](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0125-valid-palindrome/) | Easy |
@@ -697,6 +698,7 @@ This repo contains solutions to all the problems I have solved on leecode .
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
 | [0237-delete-node-in-a-linked-list](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0237-delete-node-in-a-linked-list/) | Medium |
 | [0707-design-linked-list](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0707-design-linked-list/) | Medium |
 ## Design
