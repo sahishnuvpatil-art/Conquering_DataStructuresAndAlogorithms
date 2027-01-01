@@ -361,6 +361,7 @@ This repo contains solutions to all the problems I have solved on leecode .
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0021-merge-two-sorted-lists](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0060-permutation-sequence](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0060-permutation-sequence/) | Hard |
 | [0231-power-of-two](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0231-power-of-two/) | Easy |
 | [0326-power-of-three](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0326-power-of-three/) | Easy |
@@ -699,6 +700,7 @@ This repo contains solutions to all the problems I have solved on leecode .
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
+| [0021-merge-two-sorted-lists](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0237-delete-node-in-a-linked-list](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0237-delete-node-in-a-linked-list/) | Medium |
 | [0707-design-linked-list](https://github.com/sahishnuvpatil-art/leetcode/tree/main/0707-design-linked-list/) | Medium |
 ## Design
